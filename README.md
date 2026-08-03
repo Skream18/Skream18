@@ -30,15 +30,7 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shahmeer0khan0@gmail.com) <br><br>
 
 
-# 📊 GitHub Analytics
 
-<div>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Skream18&theme=dark" width="90%" />
-  <br>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Skream18&theme=dark" width="45%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Skream18&theme=dark" width="45%" />
- 
-</div>
 
 <br>
 
