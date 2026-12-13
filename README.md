@@ -4,7 +4,7 @@
 # 💫 About Me:
 
 
-👋 Hi, I'm **Shahmeer Khan Khanzada**, a Year 2 **BSc Computer Science student at City University of Hong Kong** <br>
+👋 Hi, I'm **Shahmeer Khan Khanzada**, a Year 3 **BSc Computer Science student at City University of Hong Kong** <br>
 📖 I'm currently working on ab **AI-Powered Narrative-to-Video Synthesis Engine** – an AI pipeline that turns text into dynamic video sequences.<br>
  ✍️ I'm currently learning **Deep Learning and Natural Language Processing (NLP)** as part of my machine learning journey.<br><br>
 
